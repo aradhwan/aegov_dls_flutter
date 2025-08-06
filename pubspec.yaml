@@ -1,7 +1,7 @@
 name: aegov_dls_flutter
 description: "UAE Design System"
 version: 0.0.1
-homepage:
+repository: https://github.com/aradhwan/aegov_dls_flutter
 
 environment:
   sdk: ^3.8.1
